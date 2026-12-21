@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RUHVI | Ladies Handbags</title>
+<meta name="description" content="RUHVI ladies handbags: totes, crossbody bags, satchels and clutches. Style with soul.">
+<link rel="icon" href="assets/mark.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="bar">Complimentary shipping and signature gift packaging on all orders</p>
+<header>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <a class="brand" href="./"><img src="assets/mark.png" alt=""><img src="assets/wordmark.png" alt="RUHVI"></a>
+  <nav id="nav"><a href="#shop" data-cat="All">All bags</a><a href="#shop" data-cat="Totes">Totes</a><a href="#shop" data-cat="Crossbody">Crossbody</a><a href="#shop" data-cat="Clutches">Clutches</a><a href="#about">About</a></nav>
+  <div class="tools"><input id="search" type="search" placeholder="Search bags" aria-label="Search bags"><button id="wish">Saved (0)</button><button id="open">Bag (0)</button></div>
+</header>
+
+<main id="shop">
+  <h1>All handbags</h1>
+  <p class="intro">Carefully crafted silhouettes in premium leather, defined by timeless form and modern versatility.</p>
+  <div class="filters">
+    <label>Category <select id="cat"><option>All</option><option>Totes</option><option>Crossbody</option><option>Satchels</option><option>Clutches</option><option>Shoulder</option></select></label>
+    <label>Colour <select id="color"><option>All</option><option>Black</option><option>Pink</option></select></label>
+    <label>Price <select id="price"><option value="9999">Any</option><option value="300">Up to $300</option><option value="400">Up to $400</option></select></label>
+    <span id="count" aria-live="polite"></span>
+    <label class="sort">Sort by <select id="sort"><option value="">Featured</option><option value="1">Price: low to high</option><option value="-1">Price: high to low</option></select></label>
+  </div>
+  <div id="grid"></div>
+</main>
+
+<section id="about">
+  <img src="assets/logo.png" alt="RUHVI, style with soul">
+  <form id="join"><h2>Join the RUHVI Club</h2><p>Hear about new arrivals first.</p>
+  <input type="email" required placeholder="Your email" aria-label="Your email"><button>Join</button><p id="joined" role="status"></p></form>
+</section>
+<footer>© 2026 RUHVI</footer>
+
+<dialog id="cart" aria-label="Your bag"><h2>Your bag</h2><ul id="items"></ul><p id="total"></p><button id="close">Continue shopping</button></dialog>
+<script src="script.js"></script>
+</body>
+</html>
